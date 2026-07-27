@@ -1,0 +1,118 @@
+const properties = [
+  {
+    id: "KE-2041",
+    aiBadge: "🔥 AI Recommended",
+    title: "The Altamount Residence",
+    location: "Altamount Road, Mumbai, MH",
+    price: 185000000,
+    priceLabel: "₹18.5 Cr",
+    beds: 4,
+    baths: 5,
+    sqft: 4200,
+    type: "Penthouse",
+    status: "For Sale",
+    tag: "New Listing",
+    rera: "P51800098765",
+    image:
+      "https://images.unsplash.com/photo-1710582308582-55cc0c461c4e?q=80&w=1600&auto=format&fit=crop",
+    description:
+      "A full-floor sea-facing residence above South Mumbai, with a private lift lobby, imported marble flooring, and uninterrupted Arabian Sea views from every principal room.",
+  },
+  {
+    id: "KE-2036",
+    aiBadge: "High Buyer Demand",
+    title: "Palm Meadows Villa",
+    location: "Whitefield, Bengaluru, KA",
+    price: 67500000,
+    priceLabel: "₹6.75 Cr",
+    beds: 5,
+    baths: 5.5,
+    sqft: 5400,
+    type: "Villa",
+    status: "For Sale",
+    tag: "Exclusive",
+    rera: "PRM/KA/RERA/1251/446/PR/030624/006712",
+    image:
+      "https://images.unsplash.com/photo-1580892138193-0781eef7caf2?q=80&w=1600&auto=format&fit=crop",
+    description:
+      "A gated villa on a 4,800 sq ft plot with a private garden, home theatre, and Vaastu-compliant layout, minutes from the tech corridor.",
+  },
+  {
+    id: "KE-2028",
+    aiBadge: "Fast Selling",
+    title: "DLF Skyline Residences",
+    location: "Golf Course Road, Gurugram, HR",
+    price: 42000000,
+    priceLabel: "₹4.2 Cr",
+    beds: 3,
+    baths: 3.5,
+    sqft: 2650,
+    type: "Apartment",
+    status: "For Sale",
+    tag: "Investor Favorite",
+    rera: "RC/REP/HARERA/GGM/867/459/2023/45",
+    image:
+      "https://images.unsplash.com/photo-1627442433449-317a17fb6211?q=80&w=1600&auto=format&fit=crop",
+    description:
+      "A high-floor 3BHK in a premium Golf Course Road tower with a private deck, clubhouse access, and views over the DLF Golf Course.",
+  },
+  {
+    id: "KE-2019",
+    aiBadge: "Investor Pick",
+    title: "Koregaon Park Garden House",
+    location: "Koregaon Park, Pune, MH",
+    price: 28500000,
+    priceLabel: "₹2.85 Cr",
+    beds: 3,
+    baths: 3,
+    sqft: 2900,
+    type: "Independent House",
+    status: "For Sale",
+    tag: "Price Reduced",
+    rera: "P52100032589",
+    image:
+      "https://images.unsplash.com/photo-1650168410325-88331d3ea43b?q=80&w=1600&auto=format&fit=crop",
+    description:
+      "A boutique independent house on a tree-lined Koregaon Park lane, fully renovated with a private courtyard and dedicated staff quarters.",
+  },
+  {
+    id: "KE-2011",
+    aiBadge: "High Buyer Demand",
+    title: "Assagao Courtyard Villa",
+    location: "Assagao, North Goa",
+    price: 54000000,
+    priceLabel: "₹5.4 Cr",
+    beds: 4,
+    baths: 4.5,
+    sqft: 3800,
+    type: "Villa",
+    status: "For Sale",
+    tag: "Signature Property",
+    rera: "PRGO12345/RP/230917/000456",
+    image:
+      "https://images.unsplash.com/photo-1648995505975-8fe3ebc7b253?q=80&w=1600&auto=format&fit=crop",
+    description:
+      "A Portuguese-influenced courtyard villa set among coconut palms, with a private plunge pool and a separate guest cottage, ten minutes from Anjuna.",
+  },
+  {
+    id: "KE-2003",
+    aiBadge: "Fast Selling",
+    title: "Jubilee Hills Farmhouse",
+    location: "Jubilee Hills, Hyderabad, TG",
+    price: 36000000,
+    priceLabel: "₹3.6 Cr",
+    beds: 4,
+    baths: 4,
+    sqft: 3600,
+    type: "Farmhouse",
+    status: "For Sale",
+    tag: "Historic",
+    rera: "P02400006891",
+    image:
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=1600&auto=format&fit=crop",
+    description:
+      "A restored farmhouse on a landscaped acre in Jubilee Hills, with a mango orchard, an outdoor pavilion, and full staff accommodation.",
+  },
+];
+
+export default properties;
